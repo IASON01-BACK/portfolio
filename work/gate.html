@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>인천공항 게이트 배정 | 백형욱 포트폴리오</title>
+<meta name="description" content="비행기 94대를 게이트 67곳에 나눠 세우는 최적화 모형입니다.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#18191b">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><circle cx='8' cy='8' r='7' fill='%23ff4a1f'/></svg>">
+<link rel="stylesheet" href="../css/fonts.css">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/gate-sim.css">
+<script src="../js/page.js" defer></script>
+<script src="../js/gate-sim.js" defer></script>
+</head>
+<body class="case">
+<a class="skip" href="#story">본문으로 바로 가기</a>
+<header class="top">
+  <a href="../index.html">백형욱<span>&nbsp;포트폴리오</span></a>
+  <a href="../index.html#work">프로젝트</a>
+  <a href="../index.html#about">소개</a>
+  <a class="button" href="mailto:iason01@naver.com">메일 보내기</a>
+</header>
+<main id="story">
+<div class="case__head grid">
+  <p class="no"><b lang="en">PROJECT 04</b></p>
+  <h1 style="view-transition-name:t-gate">인천공항 게이트 배정</h1>
+  <p class="lead">비행기 94대를 게이트 67곳에 나눠 세우는 최적화 모형입니다.</p>
+  <dl class="facts"><div><dt>역할</dt><dd>2인 팀<br>최적화 모형 구축과 검증</dd></div><div><dt>기간</dt><dd>2026년 2학기 최적화응용</dd></div><div><dt>도구</dt><dd><span>Python</span> <span>Gurobi</span></dd></div></dl>
+</div>
+<div class="case__cover"><video src="../video/gate-sim.mp4" poster="../img/gate-sim.webp" width="1440" height="806" muted loop playsinline preload="none" data-loop aria-label="인천공항 제2터미널 게이트 배정 3D 애니메이션. 시간이 흐르며 비행기가 배정된 게이트로 들어오고 나간다."></video></div>
+<section class="part step grid"><h2 lang="en">Problem</h2><div class="body rise"><h3 class="claim">가까운 게이트에 몰면 지연이 번집니다</h3><p>아침 6시부터 10시까지 제2터미널에서 게이트를 배정할 시간 구간은 98개입니다. 먼 게이트에 서면 승객이 오래 걷습니다. 가까운 게이트에 촘촘히 세우면 앞 비행기가 조금만 늦어도 뒤 비행기가 기다립니다.</p></div></section>
+<div class="plate plate--right grid"><figure class="rise-self"><img src="../img/gate.webp" width="1600" height="1067" alt="인천공항 제2터미널 245번 탑승구와 창밖의 관제탑" loading="lazy"><figcaption>제2터미널 245번 탑승구</figcaption></figure></div>
+<section class="part step grid"><h2 lang="en">Insight</h2><div class="body rise"><h3 class="claim">걷는 시간과 지연 위험을 같은 단위로 쟀습니다</h3><p>가깝지만 촘촘한 배정과 멀지만 여유 있는 배정은 그대로는 비교하기 어렵습니다. 둘 다 승객 수에 시간을 곱한 값으로 바꾸면 한 식에 넣을 수 있습니다. 지연될 확률은 전날 운항 기록에서 구했습니다.</p></div></section>
+<div class="plate plate--right grid"><figure class="rise-self"><a class="zoom" href="../img/gate-delay.webp"><img src="../img/gate-delay.webp" width="1870" height="663" alt="같은 게이트에서 앞뒤 비행기 간격이 짧을수록 앞 비행기의 지연이 뒤로 번질 확률이 커지는 그래프. 간격 25분이면 21%다." loading="lazy"></a><figcaption>앞뒤 비행기의 간격이 짧을수록 지연이 뒤로 번질 확률이 큽니다. 노란 범위에서만 위험을 계산했습니다. <span>누르면 크게 보입니다.</span></figcaption></figure></div>
+<section class="part step grid"><h2 lang="en">Strategy</h2><div class="body rise"><h3 class="claim">조건을 더해 가며 네 모형을 비교했습니다</h3><p>버스로 옮기는 시간과 걷는 시간과 지연 위험을 더한 값이 가장 작아지는 배정을 찾았습니다.</p><p>기본 조건만 지킨 모형에 실무 조건 세 가지를 더했습니다. 비행기 사이 여유를 20분으로 늘렸습니다. 승객이 많은 비행기는 버스로 보내지 않았습니다. 한 구역에 승객이 몰리지 않게 했습니다.</p><p>가까운 게이트 4곳을 막는 경우와 여유를 30분으로 늘리는 경우도 따로 풀었습니다.</p></div></section>
+<section class="part step grid"><h2 lang="en">Execution</h2><div class="body rise"><h3 class="claim">이상한 결과를 끝까지 거슬러 올라갔습니다</h3><h4>자료</h4><p>2026년 10월 13일의 실제 운항 기록을 공공데이터로 받아 비행기마다 게이트를 쓰는 시간 구간을 만들었습니다.</p><h4>오류 추적</h4><p>계산 결과가 이상해 거슬러 올라가니 거리 계산이 틀려 있었습니다. 바로잡은 뒤 모형 4개를 모두 다시 풀었습니다.</p><h4>검사</h4><p>Gurobi의 답은 솔버를 쓰지 않는 코드로 처음부터 다시 계산해 확인했습니다.</p></div></section>
+<figure class="sim"><div class="gsim" id="gate-sim" data-ui><div class="gs-stage"><canvas aria-label="인천공항 제2터미널 게이트 배정 3D 애니메이션. 시간이 흐르며 비행기가 배정된 게이트로 들어오고 나간다." role="img"></canvas><aside aria-label="선택한 비행기나 게이트의 정보" class="gs-panel" hidden=""></aside></div>
+
+<div class="gs-story" hidden><ol aria-label="단계 고르기" class="gs-steps"></ol>
+<div aria-live="polite" class="gs-card"><div class="gs-head"><span class="gs-no">1 / 11</span><span aria-level="4" class="gs-title" role="heading">비행기 한 대가 게이트를 쓰는 시간</span></div>
+<p class="gs-body"></p><div class="gs-aid"></div></div>
+<div class="gs-nav"><button class="gs-prev" type="button">◀ 이전</button><button class="gs-again" type="button">↺ 다시 보기</button><button class="gs-next" type="button">다음 ▶</button>
+<label class="gs-autolab"><input class="gs-auto" type="checkbox"/> 자동으로 넘기기</label><button class="gs-free" type="button">건너뛰고 자유롭게 보기</button></div></div>
+<div class="gs-freebox" hidden="">
+<div aria-label="지금 시각의 핵심 지표" class="gs-kpis" role="group"></div>
+<div class="gs-bar"><button aria-pressed="false" class="gs-play" type="button">재생</button><button class="gs-reset" type="button">처음부터</button>
+<span aria-live="off" class="gs-clock">05:35</span><input aria-label="시각 옮기기" class="gs-time" step="1" type="range"/>
+<select aria-label="재생 속도" class="gs-speed"><option value="0.5">느리게</option><option selected="" value="1">보통</option><option value="2">빠르게</option><option value="4">아주 빠르게</option></select>
+<select aria-label="보여 줄 배정 모형" class="gs-model"><option value="hard">Hard (여유 10분)</option><option selected="" value="practical">Practical (여유 20분)</option><option value="closed4">S1 신규 배정 제한</option><option value="buffer30">S2 여유 30분</option></select>
+<select aria-label="강조해서 볼 비행기" class="gs-filter"><option value="all">강조 없음</option><option value="risk">10~30분 간격 연결</option><option value="big">대형기 (등급 3~4)</option><option value="moved">실제와 게이트가 다른 비행기</option></select></div>
+<div class="gs-bar gs-group"><span>카메라</span><button aria-pressed="false" class="gs-cam" data-cam="all" type="button">전체</button><button aria-pressed="false" class="gs-cam" data-cam="hall" type="button">출국장</button><button aria-pressed="false" class="gs-cam" data-cam="A" type="button">A구역</button><button aria-pressed="false" class="gs-cam" data-cam="B" type="button">B구역</button><button aria-pressed="true" class="gs-cam" data-cam="tour" type="button">자동으로 둘러보기</button><button aria-label="확대" class="gs-zoom" data-z="in" type="button">＋</button><button aria-label="축소" class="gs-zoom" data-z="out" type="button">－</button></div>
+<div class="gs-legend"><span><i style="background:#5aa9e6"></i>대한항공</span><span><i style="background:#ef8f6b"></i>아시아나</span><span><i style="background:#9b8cf0"></i>진에어</span><span><i style="background:#3f6fb5"></i>델타 등 기타</span><span><i style="background:#b7c0c9"></i>옮기지 않는 고정 비행기</span><span>사람 1명 = 승객 약 25명</span><span>빨간 X = 신규 배정 제한 게이트 (S1)</span><span>비행기나 게이트를 누르면 상태가 나옵니다. 끌면 이동하고 한 번 누른 뒤 휠로 확대합니다.</span></div></div></div><figcaption>직접 움직여 볼 수 있습니다. 시각과 모형과 카메라를 바꾸면 배정이 어떻게 달라지는지 보입니다.</figcaption></figure>
+<section class="part step step--last grid"><h2 lang="en">Result</h2><div class="body rise"><h3 class="claim">모형 안에서 평균 걷는 거리가 100m 줄었습니다</h3><dl class="sums"><div><dt>실무 모형의 평균 걷는 거리</dt><dd class="nums">540m</dd></div><div><dt>그날의 실제 배정을 같은 가정으로 잰 거리</dt><dd class="nums">640m</dd></div><div><dt>배정한 시간 구간</dt><dd class="nums">98개</dd></div><div><dt>실무 모형의 답과 최적값의 최대 차이</dt><dd class="nums">1.00%</dd></div></dl><p>기본 모형에서는 11시에 떠나는 승객의 85%가 한 구역에 몰렸습니다. 실무 조건을 넣자 모든 시간대에서 60% 안으로 나뉘었습니다.</p><p>승객 수와 걷는 거리와 게이트를 쓰는 시간은 공개 자료가 없어 직접 정한 가정입니다. 실제 기록을 넣어 본 실험이며 인천공항의 배정을 평가한 결과는 아닙니다.</p></div></section>
+<div class="plate plate--right grid"><figure class="rise-self"><a class="zoom" href="../img/gate-zones.webp"><img src="../img/gate-zones.webp" width="1870" height="833" alt="시간대별 출발 승객이 두 구역으로 나뉜 비율. 11시에 기본 모형은 B구역이 85%지만 실무 모형은 49%다." loading="lazy"></a><figcaption>시간대별 출발 승객이 A구역과 B구역으로 나뉜 비율. Hard가 기본 모형이고 Practical이 실무 모형입니다. <span>누르면 크게 보입니다.</span></figcaption></figure></div>
+</main>
+<nav class="next" aria-label="다음 프로젝트"><a href="antarctica.html"><p>다음 프로젝트</p><h2 style="view-transition-name:t-antarctica">남극 관측 경로</h2></a></nav>
+<footer class="end"><p>운항 기록은 인천국제공항공사 공공데이터입니다. 245번 탑승구 사진은 위키미디어 공용의 Vitsuha 작품입니다 (CC BY-SA 4.0).</p></footer>
+</body>
+</html>

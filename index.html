@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>백형욱 포트폴리오</title>
+<meta name="description" content="백형욱의 포트폴리오입니다. 문제를 찾고 데이터로 확인해 서비스로 풀어낸 과정을 담았습니다.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#18191b">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><circle cx='8' cy='8' r='7' fill='%23ff4a1f'/></svg>">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+<script src="data/aed.js" defer></script>
+<script src="data/shapes.js" defer></script>
+<script src="js/page.js" defer></script>
+<script src="js/field.js" defer></script>
+</head>
+<body class="home">
+<a class="skip" href="#work">프로젝트로 바로 가기</a>
+<canvas id="field" aria-hidden="true"></canvas>
+
+<main>
+
+<section class="cover" aria-label="표지">
+  <p class="cover__who" lang="en"><span>BAIK HYUNGWOOK</span><span>SOONGSIL UNIV</span></p>
+  <p class="cover__say">사람들의 불편을<br>데이터로 찾고<br>서비스로 풉니다</p>
+  <div class="cover__title">
+    <h1><i lang="en">PORTFOLIO</i> <b>백형욱 <span>서비스 기획과 데이터 분석</span></b></h1>
+  </div>
+  <nav class="cover__nav" aria-label="바로 가기"><a href="#resume">이력</a> <a href="#work">프로젝트</a> <a href="#about">할 수 있는 일</a> <a href="#contact">연락처</a></nav>
+</section>
+
+<section class="resume" id="resume" aria-labelledby="me">
+  <div class="me">
+    <h2 id="me"><mark>질문하는 사람</mark><br>백형욱입니다.</h2>
+    <img src="img/profile.webp" width="413" height="413" alt="백형욱 증명사진">
+    <dl>
+      <div><dt lang="en">Name</dt><dd>백형욱</dd></div>
+      <div><dt lang="en">Phone</dt><dd><a href="tel:+821048243569">010-4824-3569</a></dd></div>
+      <div><dt lang="en">E-mail</dt><dd><a href="mailto:iason01@naver.com?subject=%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4%EB%A5%BC%20%EB%B3%B4%EA%B3%A0%20%EC%97%B0%EB%9D%BD%EB%93%9C%EB%A6%BD%EB%8B%88%EB%8B%A4">iason01@naver.com</a></dd></div>
+    </dl>
+  </div>
+  <section class="resume__edu"><h3 lang="en">Education</h3><ul>
+    <li><span>2025.03 ~ 현재</span><p><b>숭실대학교 산업정보시스템공학과</b><br>편입. 2027.07 졸업 예정</p></li>
+    <li><span>2025.02</span><p><b>학점은행제 경영학 졸업</b></p></li>
+    <li><span>2020.03 ~ 12</span><p><b>유타대학교 토목공학 중퇴</b></p></li></ul></section>
+  <section class="resume__etc"><h3 lang="en">Etc</h3><ul>
+    <li><span>2026.03</span><p><b>ADsP</b></p></li>
+    <li><span>2024.10</span><p><b>네트워크관리사 2급</b></p></li>
+    <li><span>2023.06</span><p><b>SMAT 1급</b></p></li></ul></section>
+  <section class="resume__award"><h3 lang="en">Award</h3><ul>
+    <li><span>2026.10 ~ 11</span><p>숭실대 창업지원단<br>창업동아리 핀치 최우수</p></li>
+    <li><span>2026.08</span><p>2026 공공데이터 활용<br>아이디어 경진대회 대상</p></li>
+    <li><span>2025.08</span><p>멋쟁이사자처럼 대학 13기<br>중앙 해커톤 본선 진출</p></li></ul></section>
+  <section class="resume__project"><h3 lang="en">Project</h3><ul>
+    <li><span>2026.03 ~ 현재</span><a href="#pinch">음악 기록 앱 핀치 대표</a></li>
+    <li><span>2026.10 ~ 11</span><a href="#webster">웹스터 기획과 개발</a></li>
+    <li><span>2026.10</span><a href="#isolation">빅콘테스트 사회적 고립 신호 찾기</a></li>
+    <li><span>2026년 2학기</span><a href="#rescue">재난의료 이송 시뮬레이션</a></li>
+    <li><span>2026년 2학기</span><a href="#gate">인천공항 게이트 배정 최적화</a></li>
+    <li><span>2026년 2학기</span><a href="#antarctica">남극 관측 경로 최적화</a></li>
+    <li><span>2026년 2학기</span><a href="#lesson">야구 레슨장 결석과 보강 절차</a></li>
+    <li><span>2026.08</span><a href="#unithon">UNITHON 운영 총괄</a></li>
+    <li><span>2026.07 ~ 08</span><a href="#golden4">골든 4분 AED 접근성 분석</a></li>
+    <li><span>2025.08</span><a href="#breathe">AI 기록 서비스 숨쉬어</a></li></ul></section>
+</section>
+
+<section class="intro grid">
+  <h2 class="reveal"><span>질문을 계속 던집니다</span></h2>
+  <div class="rise">
+    <p class="lead">누군가 겪는 불편을 발견하고 실제로 해결해 주는 데까지가 제 일이라고 생각합니다. 팀에서는 먼저 질문을 던지고 나온 답을 조율합니다.</p>
+    <p style="margin-top:1.4rem">프로젝트는 모두 같은 순서로 정리했습니다. 무엇이 문제였는지 보고 단서를 찾습니다. 방향을 정해 실행한 뒤 결과를 확인합니다.</p>
+  </div>
+</section>
+
+<div id="work"></div>
+
+<section class="pinch" id="pinch">
+  <div class="stage grid">
+    <div class="text rise">
+      <p class="no"><b lang="en">PROJECT 01</b><span>6인 팀 대표</span><span>2026.03부터 현재</span></p>
+      <h2 class="reveal" style="view-transition-name:t-pinch"><span>핀치</span></h2>
+      <p class="lead">음악을 들은 자리에 그날의 감정을 남기는 앱</p>
+      <ol class="flow">
+        <li><b lang="en">Problem</b><p>사진은 남아도 그때 듣던 노래와 감정은 남길 곳이 없었습니다.</p></li>
+        <li><b lang="en">Insight</b><p>소셜 피드를 만들었지만 거의 쓰이지 않았습니다. 사람을 다시 부른 건 푸시 알림이었습니다.</p></li>
+        <li><b lang="en">Strategy</b><p>소셜 피드를 내려놓고 개인 감정 기록 앱으로 방향을 바꿨습니다.</p></li>
+        <li><b lang="en">Execution</b><p>인터뷰 12건과 설문 100명으로 확인하고 iOS와 안드로이드에 출시했습니다.</p></li>
+        <li><b lang="en">Result</b><p>가입자 321명과 누적 핀 785개. 앱 설치 1건에 드는 광고비는 32% 줄었습니다.</p></li>
+      </ol>
+      <a class="more" href="work/pinch.html">전체 과정 보기</a>
+    </div>
+    <div class="form" data-form="pin" role="img" aria-label="점이 모여 만든 핀치 로고. 음표가 든 지도 핀 모양이다."><img src="img/field-pin.webp" width="900" height="1130" alt="" loading="lazy"></div>
+  </div>
+  <div class="shots grid">
+    <figure class="rise-self"><video src="video/pinch-film.mp4" poster="img/film-poster.webp" width="540" height="960" muted loop playsinline preload="none" data-loop aria-label="핀치 브랜드 영상. 비 오는 밤거리에 주황색 핀이 켜진다."></video>
+      <figcaption>핀치 브랜드 영상. AI 영상 도구 Higgsfield로 만들었습니다.</figcaption></figure>
+    <figure class="rise-self"><img src="img/pinch-map.webp" width="620" height="1348" alt="핀치 앱의 지도 화면. 서울과 경기 곳곳에 핀 개수가 묶여 보인다." loading="lazy">
+      <figcaption>사람들이 남긴 핀이 모인 지도</figcaption></figure>
+    <figure class="rise-self"><img src="img/pinch-pin.webp" width="620" height="1348" alt="핀치 앱에서 핀 하나를 연 화면. 앨범 표지 아래에 그 노래에 얽힌 글이 있다." loading="lazy">
+      <figcaption>핀 하나를 누르면 열리는 노래와 이야기</figcaption></figure>
+    <p class="links"><a href="https://apps.apple.com/kr/app/pinch-music-map/id6766144668">App Store에서 받기</a> <a href="https://play.google.com/store/apps/details?id=com.musicspace.app">Google Play에서 받기</a> <a href="https://pinch-map.com/">공식 사이트</a> <a href="https://www.instagram.com/pinch_musicmap/">Instagram</a></p>
+  </div>
+  <div class="biz grid">
+    <div class="rise">
+      <h3>사업화</h3>
+      <p class="lead">지금 아티스트들과 협업하고 있습니다.</p>
+      <p>아티스트의 노래와 이야기를 아티스트 전용 핀으로 지도에 올립니다. 핀을 열면 아티스트를 팔로우하고 다가오는 공연을 확인할 수 있습니다.</p>
+      <p>팀원들과 공동사업자로 등록했습니다. 숭실대 창업지원단 창업동아리에서는 최우수를 받았습니다.</p>
+    </div>
+    <figure class="rise-self"><div class="phones">
+      <img src="img/artist-map.webp" width="620" height="1342" alt="핀치 지도 화면. 일반 핀 사이에 LP판 모양의 아티스트 핀이 있고 여기서 처음 불렀어요라는 말풍선이 떠 있다." loading="lazy">
+      <img src="img/artist-pin.webp" width="620" height="1342" alt="아티스트 핀을 누르면 열리는 화면. 노래와 아티스트의 말과 팔로우 버튼과 다가오는 공연이 보인다." loading="lazy"></div>
+      <figcaption>지도에 LP판 모양으로 뜨는 아티스트 핀과 누르면 열리는 화면. 곡과 아티스트는 예시입니다.</figcaption></figure>
+  </div>
+  <div class="next-plan grid">
+    <h3 class="reveal"><span>다음 계획</span></h3>
+    <div class="rise">
+      <p class="lead">연인모드를 만들고 있습니다. 짧은 기간 안에 수익을 내는 것이 목표입니다.</p>
+      <a class="more" href="work/pinch.html#business">사업화 과정 보기</a>
+    </div>
+  </div>
+</section>
+
+<section class="aed" id="golden4">
+  <div class="hold" data-dusk><div class="stage grid">
+    <div class="text rise">
+      <p class="no"><b lang="en">PROJECT 02</b><span>개인 프로젝트</span><span>2026.07~08</span></p>
+      <h2 class="reveal" style="view-transition-name:t-golden4"><span>골든 4분</span></h2>
+      <p class="lead">지금 쓸 수 있는 AED를 계산한 분석</p>
+      <ol class="flow">
+        <li><b lang="en">Problem</b><p>AED는 설치 대수와 거리로만 관리합니다. 건물이 문을 닫으면 그 안의 AED도 함께 잠깁니다.</p></li>
+        <li><b lang="en">Insight</b><p>심야에는 AED 열 대 중 네 대를 쓸 수 없었습니다.</p></li>
+        <li><b lang="en">Strategy</b><p>고령인구가 많은데 심야에 쓸 수 없는 지역부터 고치도록 순서를 매겼습니다.</p></li>
+        <li><b lang="en">Execution</b><p>전국 63,114대의 운영시간을 분 단위로 바꿔 시각마다 계산했습니다.</p></li>
+        <li><b lang="en">Result</b><p>2026 공공데이터 활용 아이디어 경진대회 대상을 받았습니다.</p></li>
+      </ol>
+      <a class="more" href="work/golden4.html">전체 과정 보기</a>
+    </div>
+    <div class="form" data-form="korea" role="img" aria-label="전국 AED 63,114대의 위치로 그린 한국 지도. 고른 시각에 쓸 수 있는 AED만 밝다."><img src="img/field-korea.webp" width="900" height="966" alt="" loading="lazy">
+      <p class="mark mark--imsil">전북 임실군 위험도 1위<br>심야에는 70대 중 7대</p></div>
+    <div class="clock">
+      <p class="clock__now"><span data-when>화요일 오후 2시</span><br>쓸 수 있는 AED <span class="nums" data-count>62,339</span>대</p>
+      <input type="range" min="0" max="23" step="1" value="14" aria-label="지도의 시각 바꾸기" data-clock>
+    </div>
+  </div></div>
+</section>
+
+<section class="rescue" id="rescue">
+  <div class="split split--left grid">
+    <div class="text rise">
+      <p class="no"><b lang="en">PROJECT 03</b><span>팀 과제</span><span>2026년 2학기</span></p>
+      <h2 class="reveal" style="view-transition-name:t-rescue"><span>재난의료 이송</span></h2>
+      <p class="lead">재난 현장에서 수술실까지 환자 380명의 이동을 재현한 시뮬레이션</p>
+      <a class="more" href="work/rescue.html">전체 과정 보기</a>
+    </div>
+    <div class="rise">
+      <ol class="flow">
+        <li><b lang="en">Problem</b><p>가장 위급한 환자의 생존율은 12시간 만에 73.5%에서 16.5%로 떨어집니다.</p></li>
+        <li><b lang="en">Insight</b><p>환자의 결과는 의사의 실력뿐 아니라 어디에서 얼마나 기다리는지에 따라서도 달라집니다.</p></li>
+        <li><b lang="en">Strategy</b><p>구조부터 이송과 검사와 수술까지 하나로 잇고 줄마다 기다린 시간을 쟀습니다.</p></li>
+        <li><b lang="en">Execution</b><p>Arena 모듈 36개로 모형을 만들고 같은 규칙을 Python으로 300번 돌려 검산했습니다.</p></li>
+        <li><b lang="en">Result</b><p>구급차 앞의 줄이 평균 418.5분으로 가장 길었습니다. 기대 생존자는 380명 중 140명입니다.</p></li>
+      </ol>
+    </div>
+    <figure class="tabletop"><div><video src="video/rescue-sim.mp4" poster="img/rescue-sim.webp" width="1440" height="810" muted loop playsinline preload="none" data-loop aria-label="재난의료 이송 애니메이션. 재난지역에서 기다리던 환자가 구급차를 타고 병원에 도착해 검사와 수술을 받는다."></video></div>
+      <figcaption>환자가 구급차를 타고 검사실과 수술실로 가는 길을 그린 애니메이션. 화면 속 숫자는 설명을 위해 단순하게 만든 값이라 Arena 결과와 다릅니다.</figcaption></figure>
+  </div>
+</section>
+
+<section class="gate" id="gate">
+  <div class="split split--right grid">
+    <div class="text rise">
+      <p class="no"><b lang="en">PROJECT 04</b><span>2인 팀</span><span>2026년 2학기</span></p>
+      <h2 class="reveal" style="view-transition-name:t-gate"><span>인천공항 게이트 배정</span></h2>
+      <p class="lead">비행기 94대를 게이트 67곳에 나눠 세우는 최적화 모형</p>
+      <a class="more" href="work/gate.html">직접 움직여 보기</a>
+    </div>
+    <div class="rise">
+      <ol class="flow">
+        <li><b lang="en">Problem</b><p>먼 게이트에 서면 승객이 오래 걷습니다. 가까운 게이트에 촘촘히 세우면 작은 지연도 뒤로 번집니다.</p></li>
+        <li><b lang="en">Insight</b><p>걷는 시간과 지연 위험을 같은 단위로 바꾸면 한 번에 비교할 수 있습니다.</p></li>
+        <li><b lang="en">Strategy</b><p>버스와 걷기와 지연 위험을 더한 값이 가장 작아지는 배정을 찾았습니다.</p></li>
+        <li><b lang="en">Execution</b><p>실제 운항 기록으로 풀었습니다. 결과가 이상해 거리 계산 오류를 찾아냈고 모형 4개를 다시 풀었습니다.</p></li>
+        <li><b lang="en">Result</b><p>모형의 거리 가정에서 평균 걷는 거리가 640m에서 540m로 줄었습니다.</p></li>
+      </ol>
+    </div>
+    <figure><video src="video/gate-sim.mp4" poster="img/gate-sim.webp" width="1440" height="806" muted loop playsinline preload="none" data-loop aria-label="인천공항 제2터미널 게이트 배정 3D 애니메이션. 시간이 흐르며 비행기가 배정된 게이트로 들어오고 나간다."></video>
+      <figcaption>최적화로 구한 배정을 그대로 움직인 3D 애니메이션. 게이트 배치는 모형의 가정입니다.</figcaption></figure>
+  </div>
+</section>
+
+<section class="sea" id="antarctica">
+  <div class="hold" data-sail><div class="stage grid">
+    <div class="text rise">
+      <p class="no"><b lang="en">PROJECT 05</b><span>개인 과제</span><span>2026년 2학기</span></p>
+      <h2 class="reveal" style="view-transition-name:t-antarctica"><span>남극 관측 경로</span></h2>
+      <p class="lead">관측 지점 130곳을 가장 빨리 도는 순서</p>
+      <p class="log" aria-live="off"><b class="nums" data-hours>500시간</b><span class="nums" data-stops>130곳 관측 완료</span></p>
+      <ol class="flow">
+        <li><b lang="en">Problem</b><p>지점 130곳을 도는 순서는 220자리 수만큼 많습니다.</p></li>
+        <li><b lang="en">Insight</b><p>가까워 보여도 지점 사이 직선의 34%는 육지나 빙붕을 지납니다.</p></li>
+        <li><b lang="en">Strategy</b><p>상용 프로그램이 답을 확정하지 못해 계산법을 직접 만들었습니다.</p></li>
+        <li><b lang="en">Execution</b><p>경로의 일부를 뒤집거나 한 지점을 옮겨 보며 빨라질 때만 받아들였습니다.</p></li>
+        <li><b lang="en">Result</b><p>상용 프로그램의 503시간보다 짧은 500시간 경로를 찾았습니다.</p></li>
+      </ol>
+      <a class="more" href="work/antarctica.html">전체 과정 보기</a>
+    </div>
+    <div class="form" data-form="sea" role="img" aria-label="남극 아문센해 지도. 관측 지점 130곳을 잇는 500시간 항로가 차례로 그려진다."><img src="img/field-sea.webp" width="1100" height="972" alt="" loading="lazy">
+      <p class="mark mark--home">뉴질랜드 리틀턴으로</p></div>
+  </div></div>
+</section>
+
+<section class="webster grid" id="webster">
+  <div class="text rise">
+    <p class="no"><b lang="en">PROJECT 06</b><span>4인 팀 기획과 개발</span><span>2026.10~11</span></p>
+      <h2 class="reveal" style="view-transition-name:t-webster"><span>웹스터</span></h2>
+      <p class="lead">쓰던 홈페이지를 그대로 옮기고 말로 고치는 서비스</p>
+    <ol class="flow">
+        <li><b lang="en">Problem</b><p>작은 가게의 홈페이지는 자주 고치지 않아도 달마다 이용료가 나갑니다.</p></li>
+        <li><b lang="en">Insight</b><p>싸게 옮기고 싶은 마음과 돈을 낼 마음은 따로 확인해야 했습니다.</p></li>
+        <li><b lang="en">Strategy</b><p>홈페이지를 가벼운 파일로 옮기고 수정은 AI에게 말로 부탁하게 했습니다.</p></li>
+        <li><b lang="en">Execution</b><p>제작 도구 10종류로 만든 사이트 20곳을 옮겨 보며 받을 수 있는 신청을 가려냈습니다.</p></li>
+        <li><b lang="en">Result</b><p>외부 신청 2건을 받았지만 결제는 0건이었습니다.</p></li>
+      </ol>
+    <a class="more" href="work/webster.html">전체 과정 보기</a>
+  </div>
+  <figure class="rise-self"><img src="img/webster.webp" width="1425" height="900" alt="웹스터 첫 화면. 쓰던 홈페이지, 그대로 옮겨 드려요라는 제목과 신청 양식이 보인다." loading="lazy">
+    <figcaption>운영 중인 웹스터 첫 화면. <a href="https://websterkr.com/">websterkr.com</a></figcaption></figure>
+</section>
+
+<section class="others grid">
+  <h2>다른 프로젝트</h2>
+  <ul data-others>
+    <li class="on" id="unithon"><figure><img class="whole" src="img/unithon.webp" width="675" height="296" alt="UNITHON 2026 대표 이미지. 스파르탄 위닝 창업 캠프, 2026 숭실대학교 교내 연합 해커톤. 2026년 8월 24일부터 26일까지." loading="lazy"></figure>
+      <button type="button">UNITHON 운영 총괄</button>
+      <p>숭실대 교내 연합 해커톤의 운영진 7명을 총괄했습니다. 무대와 진행 순서를 기획하고 외부 전문가가 심사와 멘토링을 맡는 체계를 만들었습니다. <span>2026.08</span></p></li>
+    <li id="isolation"><figure><div class="panel"><svg viewBox="0 0 400 250" role="img" aria-label="취약 요인이 많을수록 도움받을 사람이 없다는 응답이 늘어나는 막대그래프. 2025년 기준 0개 7.7%, 1개 11.8%, 2개 15.8%, 3개 이상 25.4%." font-size="14" fill="var(--muted)">
+        <g fill="var(--dot-off)"><rect x="8" y="145.3" width="40" height="74.7"/><rect x="108" y="126.9" width="40" height="93.1"/><rect x="208" y="94.7" width="40" height="125.3"/><rect x="308" y="13" width="40" height="207"/></g>
+        <g fill="var(--ink)"><rect x="50" y="175.7" width="40" height="44.3"/><rect x="150" y="152.1" width="40" height="67.9"/><rect x="250" y="129.1" width="40" height="90.9"/><rect x="350" y="74" width="40" height="146"/></g>
+        <g text-anchor="middle"><text x="49" y="242">0개</text><text x="149" y="242">1개</text><text x="249" y="242">2개</text><text x="349" y="242">3개 이상</text></g></svg></div>
+      <figcaption>도움받을 사람이 없다고 답한 중장년 비율. 취약 요인이 겹칠수록 높아집니다. 어두운 막대는 2024년이고 밝은 막대는 2025년입니다.</figcaption></figure>
+      <button type="button">사회적 고립 신호 찾기</button>
+      <p>둘이서 2026 빅콘테스트에 나갔습니다. 다른 통신사 자료와 서울서베이 응답 35,192명으로 가설 4개를 다시 검정해 2개를 채택하고 2개를 버렸습니다. <span>2026.10</span></p></li>
+    <li id="breathe"><figure><img src="img/breathe.webp" width="1280" height="720" alt="숨쉬어 발표 화면. 청년의 상처를 AI로 기록한다는 소개 문구와 노트북 화면" loading="lazy"></figure>
+      <button type="button">숨쉬어</button>
+      <p>청년 아르바이트 피해를 대화로 기록하면 사건 순서를 정리해 주는 서비스입니다. 250여 개 팀이 나온 멋쟁이사자처럼 13기 중앙 해커톤에서 본선에 올랐습니다. <span>2025.08</span></p></li>
+    <li id="lesson"><figure><img src="img/lesson.webp" width="1400" height="1050" alt="야구 레슨장의 결석 접수부터 보강 확정까지 그린 업무 흐름도 일부" loading="lazy"></figure>
+      <button type="button">야구 레슨장 결석과 보강</button>
+      <p>결석 접수부터 보강 확정까지의 흐름을 그리고 Camunda에서 실행되는 절차로 만들었습니다. <span>2026년 2학기</span></p></li>
+  </ul>
+</section>
+
+<section class="about grid" id="about">
+  <h2 class="reveal"><span>할 수 있는 일</span></h2>
+  <ul class="skills rise">
+    <li><h3>AI 에이전트 여러 개를 나눠 씁니다</h3><p>Orca에서 Claude Code와 Codex를 동시에 돌립니다. 에이전트마다 작업 공간과 브랜치를 나누고 결과를 검토한 뒤에 합칩니다.</p></li>
+    <li><h3>팀과 같은 기록을 봅니다</h3><p>Slack으로 이야기하고 Notion에 자료를 정리합니다. 코드는 GitHub에서 함께 검토합니다.</p></li>
+    <li><h3>사용자에게 묻고 방향을 정합니다</h3><p>핀치를 내기 전에 인터뷰 12건과 설문 100명을 받았습니다. 출시한 뒤에는 PostHog로 사용 흐름을 매주 확인합니다.</p></li>
+    <li><h3>데이터로 순서를 매깁니다</h3><p>Python과 R로 원자료를 고치고 계산합니다. 계산 기준을 바꿔도 결론이 유지되는지까지 확인합니다.</p></li>
+    <li><h3>복잡한 흐름을 모형으로 풉니다</h3><p>Gurobi로 경로와 배정을 풀고 Arena로 대기 줄을 재현합니다. 풀리지 않는 크기는 계산법을 직접 만듭니다.</p></li>
+    <li><h3>화면과 영상까지 만듭니다</h3><p>Figma로 화면을 잡고 Higgsfield로 브랜드 영상을 만들었습니다. 광고는 메타 광고 관리자로 직접 돌렸습니다.</p></li>
+  </ul>
+  <section class="rise"><h3>산업공학을 고른 이유</h3>
+    <p>유타대에서는 토목공학을 배웠습니다. 어떤 시스템에든 쓸 수 있는 공부를 하고 싶어 산업공학으로 옮겼습니다.</p></section>
+  <section class="rise"><h3>현장에서 일한 경험</h3><ul>
+    <li><span>2026.08~09</span>용인스피드웨이 트랙데이 진행 요원. 2025년 3~4월에도 근무</li>
+    <li><span>2026.07~08</span>휴온 행사 스태프. 인천 펜타포트 락 페스티벌 부스와 관람 동선 담당</li>
+    <li><span>2023.03~09</span>CGV 미소지기. 키오스크가 어려운 어르신을 위한 칸을 제안해 반영</li>
+    <li><span>2022.12~2023.07</span>라이엇게임즈 프론트 요원. 인천공항 체험 공간에서 손님 응대</li></ul></section>
+</section>
+
+<section class="contact" id="contact">
+  <div class="contact__ask grid rise">
+    <h2>문제를 함께 풀어나가는 인재가 되고 싶습니다</h2>
+    <p><a class="lead" href="mailto:iason01@naver.com?subject=%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4%EB%A5%BC%20%EB%B3%B4%EA%B3%A0%20%EC%97%B0%EB%9D%BD%EB%93%9C%EB%A6%BD%EB%8B%88%EB%8B%A4">iason01@naver.com</a></p>
+  </div>
+  <p class="name" data-form="name" aria-hidden="true">백형욱</p>
+</section>
+
+</main>
+</body>
+</html>

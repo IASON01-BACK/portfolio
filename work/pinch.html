@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>핀치 | 백형욱 포트폴리오</title>
+<meta name="description" content="음악을 들은 자리에 그날의 감정을 남기는 앱입니다.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#18191b">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><circle cx='8' cy='8' r='7' fill='%23ff4a1f'/></svg>">
+<link rel="stylesheet" href="../css/fonts.css">
+<link rel="stylesheet" href="../css/style.css">
+<script src="../js/page.js" defer></script>
+</head>
+<body class="case">
+<a class="skip" href="#story">본문으로 바로 가기</a>
+<header class="top">
+  <a href="../index.html">백형욱<span>&nbsp;포트폴리오</span></a>
+  <a href="../index.html#work">프로젝트</a>
+  <a href="../index.html#about">소개</a>
+  <a class="button" href="mailto:iason01@naver.com">메일 보내기</a>
+</header>
+<main id="story">
+<div class="case__head grid">
+  <p class="no"><b lang="en">PROJECT 01</b></p>
+  <h1 style="view-transition-name:t-pinch">핀치</h1>
+  <p class="lead">음악을 들은 자리에 그날의 감정을 남기는 앱입니다.</p>
+  <dl class="facts"><div><dt>역할</dt><dd>6인 팀 대표<br>서비스 기획과 데이터 분석</dd></div><div><dt>기간</dt><dd>2026년 3월부터 현재</dd></div><div><dt>도구</dt><dd><span>PostHog</span> <span>메타 광고 관리자</span> <span>Figma</span></dd></div></dl>
+  <p class="links"><a href="https://apps.apple.com/kr/app/pinch-music-map/id6766144668">App Store에서 받기</a> <a href="https://play.google.com/store/apps/details?id=com.musicspace.app">Google Play에서 받기</a> <a href="https://pinch-map.com/">공식 사이트</a> <a href="https://www.instagram.com/pinch_musicmap/">Instagram</a></p>
+</div>
+<div class="case__cover"><div class="duo"><video src="../video/pinch-gate.mp4" poster="../img/gate-poster.webp" width="540" height="960" muted loop playsinline preload="none" data-loop aria-label="핀치 브랜드 영상. 붉은 핀 조형물의 구멍 너머로 해변이 보인다."></video><img src="../img/pinch-map.webp" width="620" height="1348" alt="핀치 앱 지도 화면. 서울 556개, 인천 108개처럼 지역별 핀 개수가 보인다."><img src="../img/pinch-pin.webp" width="620" height="1348" alt="핀치 앱에서 핀 하나를 연 화면. 앨범 표지 아래에 그 노래에 얽힌 글이 있다."></div></div>
+<section class="part step grid"><h2 lang="en">Problem</h2><div class="body rise"><h3 class="claim">노래와 감정은 남길 곳이 없었습니다</h3><p>기존 SNS에는 사진만 남습니다. 하지만 여행지에서 듣던 노래는 그날을 사진보다 선명하게 떠올리게 합니다. 그 음악과 감정을 장소에 남기자는 생각에서 시작했습니다.</p><p>베타에서는 다시 들어오는 사람이 크게 줄었습니다. 소셜 음악 피드를 만들었지만 소셜 기능은 거의 쓰이지 않았습니다.</p></div></section>
+<section class="part step grid"><h2 lang="en">Insight</h2><div class="body rise"><h3 class="claim">제가 원하는 것과 사용자가 원하는 것이 달랐습니다</h3><p>음악만 듣는 사람이 있었고 둘러보기만 하는 사람도 있었습니다. PostHog로 사용 기록을 매주 확인했습니다. 사람을 다시 부른 건 피드가 아니라 푸시 알림이었습니다.</p></div></section>
+<div class="plate plate--right grid"><figure class="rise-self"><div class="bars" role="img" aria-label="알림을 눌러 돌아온 530번 중 282번이 내 핀을 누가 재생했다는 알림"><p><span>내 핀을 재생했다는 알림</span><i class="grow" style="width:100.0%"></i><b class="nums">282번</b></p><p><span>그 밖의 알림</span><i class="grow" style="width:87.9%"></i><b class="nums">248번</b></p></div><figcaption>알림을 열어 본 530번 중 282번(53%)은 누군가 내 핀을 재생했다는 알림이었습니다. 2026년 12월 20일 기준</figcaption></figure></div>
+<section class="part step grid"><h2 lang="en">Strategy</h2><div class="body rise"><h3 class="claim">소셜 피드를 내려놓고 개인 기록으로 바꿨습니다</h3><p>소셜 음악 피드에서 개인 감정 기록 앱으로 방향을 바꿨습니다.</p><p>팀 의견은 마케팅을 먼저 하자는 쪽과 서비스를 먼저 고치자는 쪽으로 갈렸습니다. 저는 인터뷰를 근거로 지금 쓰는 사람부터 붙잡자고 제안했고 팀도 그렇게 정했습니다.</p></div></section>
+<section class="part step grid"><h2 lang="en">Execution</h2><div class="body rise"><h3 class="claim">묻고 만들고 광고로 확인했습니다</h3><h4>출시</h4><p>심층 인터뷰 12건과 설문 100명을 받았습니다. 사용자가 생각을 말하면서 앱을 쓰는 테스트도 했습니다. 2026년 7월 iOS와 안드로이드에 정식으로 출시했습니다.</p><h4>광고</h4><p>광고는 클릭이 아니라 설치까지 봤습니다. 11월 18일 광고는 43번 눌려 1건이 설치됐고 21일 광고는 39번 눌려 6건이 설치됐습니다. 클릭만 보면 18일이 낫지만 설치까지 보면 순서가 바뀝니다.</p></div></section>
+<div class="plate plate--two grid"><figure class="rise-self"><img src="../img/pinch-place.webp" width="1536" height="1024" alt="비 내린 숲길에 우산을 든 사람이 서 있고 길바닥에 노래 제목과 사연이 적힌 카드가 놓여 있다." loading="lazy"><figcaption>노래와 사연을 장소 위에 올린 릴스용 이미지. 장소 사진에 카드를 합성했습니다.</figcaption></figure><figure class="rise-self"><img src="../img/pinch-record.webp" width="620" height="1348" alt="핀치 기록 화면. 곡 아래에 지금 이 순간 어떤 마음이신가요라고 묻는다." loading="lazy"><figcaption>곡을 고르면 지금 어떤 마음인지 묻습니다.</figcaption></figure></div>
+<section class="part step step--last grid"><h2 lang="en">Result</h2><div class="body rise"><h3 class="claim">설치보다 첫 핀을 먼저 봅니다</h3><dl class="sums"><div><dt>전체 가입자</dt><dd class="nums">321명</dd></div><div><dt>누적 핀</dt><dd class="nums">785개</dd></div><div><dt>핀을 한 번이라도 남긴 사람</dt><dd class="nums">155명</dd></div><div><dt>앱 설치 1건당 광고비를 줄인 폭</dt><dd class="nums">32%</dd></div></dl><p>설치 1건에 4,493원이던 광고비는 누적 20만 원을 쓴 시점에 약 3,077원이 됐습니다. 가입과 핀 숫자는 팀 계정을 뺀 2026년 12월 20일 기준입니다.</p><p>가입자가 295명이었을 때 첫 핀을 남긴 사람은 142명으로 절반이 안 됐습니다. 그래서 다음 광고부터는 첫 핀을 남긴 사람 1명당 비용으로 비교합니다. 지금 목표는 떠난 사람이 돌아와 핀을 한 번 더 남기게 하는 것입니다.</p></div></section>
+<section class="part grid" id="business"><h2>사업화</h2><div class="body rise"><h3 class="claim">지금 아티스트들과 협업하고 있습니다</h3><p>팀원들과 공동사업자로 등록했습니다. 숭실대 창업지원단 창업동아리에서는 최우수를 받았습니다.</p><h4>아티스트 전용 핀</h4><p>아티스트의 노래와 이야기를 전용 핀으로 지도에 올립니다. 일반 핀과 달리 LP판 모양이라 지도에서 바로 구분됩니다. 노래를 재생하면 판이 돌아갑니다.</p><p>핀을 열면 아티스트를 팔로우하고 다가오는 공연을 확인할 수 있습니다. 인스타그램으로도 이어집니다. 비슷한 노래를 남긴 사람에게는 그 아티스트의 핀을 추천합니다.</p><h4>성과 리포트</h4><p>핀마다 본 사람과 좋아요와 재생 횟수를 정리하는 리포트도 만들었습니다. 아티스트 핀의 성과를 숫자로 확인할 수 있습니다.</p></div></section>
+<div class="plate plate--right grid"><figure class="rise-self"><div class="phones"><img src="../img/artist-map.webp" width="620" height="1342" alt="핀치 지도 화면. 일반 핀 사이에 LP판 모양의 아티스트 핀이 있고 여기서 처음 불렀어요라는 말풍선이 떠 있다." loading="lazy"><img src="../img/artist-pin.webp" width="620" height="1342" alt="아티스트 핀을 누르면 열리는 화면. 노래와 아티스트의 말과 팔로우 버튼과 다가오는 공연이 보인다." loading="lazy"><img src="../img/artist-suggestion.webp" width="620" height="1342" alt="일반 핀에 좋아요를 누르자 아래에 비슷한 아티스트의 핀을 권하는 카드가 뜬 화면." loading="lazy"></div><figcaption>지도에 뜬 아티스트 핀과 누르면 열리는 화면과 추천 카드입니다. 곡과 아티스트는 예시입니다.</figcaption></figure></div>
+<div class="plate plate--right grid"><figure class="rise-self"><a class="zoom" href="../img/artist-report.webp"><img src="../img/artist-report.webp" width="1920" height="1200" alt="아티스트 핀 성과 리포트 화면. 기간을 고르면 핀을 열어 본 사람과 좋아요와 재생과 팔로우 수가 표로 나온다." loading="lazy"></a><figcaption>아티스트에게 보내는 성과 리포트입니다. 화면 속 숫자는 모두 예시입니다. <span>누르면 크게 보입니다.</span></figcaption></figure></div>
+<section class="part grid" id="plan"><h2>다음 계획</h2><div class="body rise"><h3 class="claim">연인모드로 빠르게 수익을 내는 것이 목표입니다</h3><p>지금 연인모드를 만들고 있습니다. 짧은 기간 안에 첫 수익을 내는 것이 목표입니다. 아직 매출은 없습니다.</p><h4>시장 조사</h4><p>비슷한 앱 8곳이 무엇으로 돈을 받는지 조사했습니다. 8곳 모두 핵심 기록은 무료로 두고 꾸미거나 간직하거나 현장에 참여하는 데서 돈을 받았습니다.</p></div></section>
+</main>
+<nav class="next" aria-label="다음 프로젝트"><a href="golden4.html"><p>다음 프로젝트</p><h2 style="view-transition-name:t-golden4">골든 4분</h2></a></nav>
+<footer class="end"><p>지도와 핀과 기록 화면은 실제 출시한 버전입니다. 아티스트 핀 화면은 앱 코드에 예시 자료를 넣어 띄웠고 지도는 OpenStreetMap으로 대신했습니다. 브랜드 영상은 AI 영상 도구 Higgsfield로 만들었습니다. 비 내린 숲길 이미지는 Danil Zakhvatkin의 Unsplash 사진을 바탕으로 만들었습니다.</p></footer>
+</body>
+</html>

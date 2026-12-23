@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>재난의료 이송 | 백형욱 포트폴리오</title>
+<meta name="description" content="환자 380명이 구조부터 수술까지 거치는 길을 재현해 어디서 시간이 새는지 찾았습니다.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#18191b">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><circle cx='8' cy='8' r='7' fill='%23ff4a1f'/></svg>">
+<link rel="stylesheet" href="../css/fonts.css">
+<link rel="stylesheet" href="../css/style.css">
+<script src="../js/page.js" defer></script>
+</head>
+<body class="case">
+<a class="skip" href="#story">본문으로 바로 가기</a>
+<header class="top">
+  <a href="../index.html">백형욱<span>&nbsp;포트폴리오</span></a>
+  <a href="../index.html#work">프로젝트</a>
+  <a href="../index.html#about">소개</a>
+  <a class="button" href="mailto:iason01@naver.com">메일 보내기</a>
+</header>
+<main id="story">
+<div class="case__head grid">
+  <p class="no"><b lang="en">PROJECT 03</b></p>
+  <h1 style="view-transition-name:t-rescue">재난의료 이송</h1>
+  <p class="lead">환자 380명이 구조부터 수술까지 거치는 길을 재현해 어디서 시간이 새는지 찾았습니다.</p>
+  <dl class="facts"><div><dt>역할</dt><dd>팀 과제<br>시뮬레이션 모델링과 분석</dd></div><div><dt>기간</dt><dd>2026년 2학기</dd></div><div><dt>규모</dt><dd>환자 380명<br>대형병원 3곳<br>모듈 36개</dd></div><div><dt>도구</dt><dd><span>Arena</span> <span>Python</span></dd></div></dl>
+</div>
+<div class="case__cover"><video src="../video/rescue-sim.mp4" poster="../img/rescue-sim.webp" width="1440" height="810" muted loop playsinline preload="none" data-loop aria-label="재난의료 이송 애니메이션. 재난지역에서 기다리던 환자가 구급차를 타고 병원에 도착해 검사와 수술을 받는다."></video><p class="note">이송 과정을 그린 애니메이션입니다. 화면 속 숫자는 설명을 위해 단순하게 만든 값이라 Arena 결과와 다릅니다.</p></div>
+<section class="part step grid"><h2 lang="en">Problem</h2><div class="body rise"><h3 class="claim">시간이 곧 생존율입니다</h3><p>낮 12시에 재난이 나고 12시간 동안 환자가 구조됩니다. 구급차가 환자를 대형병원 3곳으로 옮기고 환자는 접수와 검사를 거쳐 수술을 받습니다. 가장 위급한 환자의 생존율은 12시간 만에 73.5%에서 16.5%로 떨어집니다.</p><p>제15회 한국대학생 컴퓨터 시뮬레이션 경진대회 예선 문제를 바탕으로 한 팀 과제입니다.</p></div></section>
+<section class="part step grid"><h2 lang="en">Insight</h2><div class="body rise"><h3 class="claim">결과는 줄이 생기는 자리에서 갈립니다</h3><p>환자는 구급차 앞에서도 검사실 앞에서도 기다립니다. 병원에 직접 온 일반 응급환자도 같은 검사실과 수술실을 씁니다. 그래서 환자의 결과는 의사의 실력뿐 아니라 구급차 대수와 검사 순서와 수술실 운영에 따라서도 달라집니다.</p></div></section>
+<div class="plate plate--even grid"><figure class="rise-self"><img src="../img/rescue-ambulance.webp" width="1440" height="810" alt="재난지역에 줄 선 환자들과 병원으로 가는 도로를 달리는 구급차" loading="lazy"><figcaption>재난 현장. 구급차를 기다리는 환자를 중증도에 따라 색으로 나눴습니다.</figcaption></figure><figure class="rise-self"><img src="../img/rescue-surgery.webp" width="1440" height="810" alt="대형병원 1의 X-ray, CT, 임상병리 줄과 수술실 침대" loading="lazy"><figcaption>대형병원 1. 검사실과 수술실 앞에도 줄이 생깁니다.</figcaption></figure></div>
+<section class="part step grid"><h2 lang="en">Strategy</h2><div class="body rise"><h3 class="claim">구조부터 수술까지 하나로 이었습니다</h3><p>구조와 이송과 검사와 수술을 따로 보지 않고 한 모형으로 이었습니다. 그리고 줄마다 환자가 기다린 시간을 쟀습니다.</p></div></section>
+<section class="part step grid"><h2 lang="en">Execution</h2><div class="body rise"><h3 class="claim">모듈 36개로 만들고 다른 방법으로 다시 계산했습니다</h3><h4>모형</h4><p>구급차 한 대에는 환자 한 명과 의사와 간호사가 함께 탑니다. 길이 막히는 시간에는 더 오래 걸립니다. 이런 현장의 규칙을 Arena 모형에 넣었습니다.</p><h4>검산</h4><p>같은 규칙을 Python으로 따로 만들어 300번 돌렸습니다. Arena 결과가 그 범위 안에 들어오는지 확인했습니다.</p></div></section>
+<div class="plate plate--right grid"><figure class="rise-self"><a class="zoom" href="../img/emergency-flow.webp"><img src="../img/emergency-flow.webp" width="1600" height="1507" alt="구조, 이송, 일반 응급환자, 검사, 수술 다섯 구역으로 나눈 Arena 흐름도" loading="lazy"></a><figcaption>모듈 36개로 만든 Arena 흐름도 <span>누르면 크게 보입니다.</span></figcaption></figure></div>
+<section class="part step step--last grid"><h2 lang="en">Result</h2><div class="body rise"><h3 class="claim">가장 긴 줄은 재난 현장에 있었습니다</h3><dl class="sums"><div><dt>생존이 기대되는 환자</dt><dd class="nums">140명</dd></div><div><dt>평균 생존율</dt><dd class="nums">37.3%</dd></div><div><dt>재난 현장에서 구급차를 기다린 평균 시간</dt><dd class="nums">418.5분</dd></div><div><dt>마지막 수술이 끝난 시점</dt><dd class="nums">30.3시간</dd></div></dl><p>열 번 반복한 평균입니다. 기대 생존자는 140.35명이고 오차는 위아래로 2.10명입니다.</p><p>다음 실험은 구급차 대수를 바꾸고 위급한 환자부터 태우는 조건으로 정했습니다.</p></div></section>
+<div class="plate plate--right grid"><figure class="rise-self"><div class="bars" role="img" aria-label="대기 줄마다 기다린 평균 시간. 현장 구급차 대기가 418.5분으로 가장 길다."><p><span>현장 구급차 대기</span><i class="grow" style="width:100.0%"></i><b class="nums">418.5분</b></p><p><span>병원 2 임상병리</span><i class="grow" style="width:59.9%"></i><b class="nums">250.8분</b></p><p><span>병원 3 임상병리</span><i class="grow" style="width:56.1%"></i><b class="nums">234.7분</b></p><p><span>병원 1 임상병리</span><i class="grow" style="width:55.8%"></i><b class="nums">233.7분</b></p><p><span>병원 2 수술실</span><i class="grow" style="width:53.8%"></i><b class="nums">225.3분</b></p><p><span>병원 1 수술실</span><i class="grow" style="width:11.1%"></i><b class="nums">46.6분</b></p></div><figcaption>줄마다 기다린 평균 시간</figcaption></figure></div>
+</main>
+<nav class="next" aria-label="다음 프로젝트"><a href="gate.html"><p>다음 프로젝트</p><h2 style="view-transition-name:t-gate">인천공항 게이트 배정</h2></a></nav>
+<footer class="end"><p>제15회 한국대학생 컴퓨터 시뮬레이션 경진대회 예선 문제를 바탕으로 했습니다.</p></footer>
+</body>
+</html>
